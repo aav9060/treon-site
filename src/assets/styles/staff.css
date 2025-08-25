@@ -1,0 +1,149 @@
+.cards-container {
+  display: flex;
+  gap: 5rem;
+  padding: 1rem;
+  justify-content: center;
+}
+
+.mobile-staff{
+  display: none;
+}
+
+
+@media screen and (max-width: 1400px) {
+  .cards-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+  }
+  .card{
+    margin-top: 20px;
+    width: 100% !important;
+    display: flex !important;
+  }
+}
+@media screen and (max-width: 900px) {
+  .staff-header{
+    display: none;
+  }
+  .mobile-staff {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1rem;
+    background-color: #2f2f2f;
+    color: rgb(233, 233, 233);
+  }
+  .mobile-staff img{
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+  }
+  .mobile-staff h1{
+    font-family: "Italiana", serif;
+    text-decoration: underline 2px;
+    text-underline-offset: 11px;
+    margin-top: 0;
+    font-style: italic;
+    
+  }
+
+  .mobile-staff h2{
+    margin:0;
+    font-family: "Italiana", serif;
+    font-weight: lighter;
+    font-size: 1.8rem;
+    text-transform: uppercase;
+    
+  }
+  .mobile-staff p{
+    padding: 0 2rem;
+    font-family: "Outfit", sans-serif;
+    font-size: 1rem;
+    font-weight: lighter;
+    word-spacing: 2px;
+    text-align: center;
+  }
+}
+@media screen and (min-width:2000px){
+
+  .cards-container {
+    padding: 3rem 15rem;
+  }
+  .card{
+    display: flex !important;
+  }
+  
+}
+.staff-header {
+  padding: 2rem;
+  background-image: url('src/assets/images/backgroundTextures/axiom-pattern.png');
+  background-color: #2f2f2f;
+  scroll-margin-block-start: 200px;
+}
+
+.staff-header h1 {
+  font-size: 5rem;
+  color: white;
+  font-family: 'Italiana', serif;
+  text-align: center;
+  margin: 0; 
+  text-decoration: underline 2px;
+  text-underline-offset: 10px !important;
+  letter-spacing: 3px;
+  font-style: italic;
+  font-weight: lighter;
+}
+
+
+  .staff-subtitle{
+    margin:0;
+    font-family: "Italiana", serif;
+    font-size: 1.8rem;
+    text-transform: uppercase;
+    color: white;
+    text-align: center;
+    
+  }
+
+.card {
+  display: block;
+  text-align: center;
+  align-items: center;
+  background-color: #bfbfbf;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  padding: 1.5rem;
+  scroll-snap-align: start;
+  transition: transform 0.3s ease;
+  width: 50%;
+}
+
+
+.card-content {
+  flex: 1;
+  padding-right: 1rem;
+}
+
+.card-title {
+  font-size: 2.5rem;
+  color: #1e2a38;
+  margin-bottom: 0.5rem;
+  text-decoration: underline 2px;
+}
+
+.card-description {
+  font-size: 1.3rem;
+  color: #555f6b;
+  line-height: 1.6;
+}
+
+.card-image {
+  width: 15rem;
+  height:25rem;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-right: 2.5rem;
+  border: 2px solid #1e2a38;
+}

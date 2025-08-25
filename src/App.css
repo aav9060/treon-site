@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Italiana&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Italiana&family=Outfit:wght@300;400&display=swap');
+
+html{
+    scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Lora', serif;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+.map-background{
+    color: black;
+}
+
+.map-background h1{
+    font-family: 'Italiana', serif;
+    font-weight: 600;
+    text-decoration: underline 1px;
+    text-underline-offset: 5px;
+    font-size: 5rem;
+    text-align: center;
+}
+
+.map-background h2{
+    font-family: 'Outfit', sans-serif;
+    text-decoration: underline 2px;
+    text-underline-offset: 5px;
+}
+.map{
+    display: flex;  
+    padding:0px 0px 0px 0px;
+}
+
+.map-info{
+    text-align: center;
+    width:100%;
+    bottom:0;
+    font-size: 1.3rem;
+}
+
+.reviewCarousel{
+    background-color: #b5cfda;
+    background-image: url('src/assets/images/backgroundTextures/diagonal-striped-brick.png');
+    background-attachment: fixed;
+    padding-top: 25px;
+    padding-bottom: 50px;
+}
+
+.slick-dots{
+    display: none !important;
+}
+
+.reviewCarousel h1{
+    font-family: 'Italiana', serif;
+    font-weight: 600;
+    text-decoration: underline 1px;
+    text-underline-offset: 5px;
+    font-size: 5rem;
+    text-align: center;
+    margin-bottom: 20px;
+    color: black;
+}
+
+@media screen and (max-width: 768px) {
+    .css-b1vrbs{
+        height: 315px !important;
+    }
+    .reviewCarousel h1 {
+        font-size: 3rem;
+    }
+
+    .reviewCarousel{
+        padding: 1rem;
+    }
+    
+    .reviewCarousel button{
+        display: none;
+    }
+
+    .map-background h1{
+        font-size: 3rem;
+    }
+
+    .map{
+        flex-direction: column;
+    }
+}
+
+#bf-revz-widget-987654321301115183{
+     background-color: #b5cfda;
+    background-image: url('src/assets/images/backgroundTextures/diagonal-striped-brick.png');
+    background-attachment: fixed;
+    padding-top: 25px;
+    padding-bottom: 50px;
+}

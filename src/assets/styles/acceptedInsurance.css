@@ -1,0 +1,94 @@
+.insurance-header {
+    background-image: url('src/assets/images/backgroundTextures/axiom-pattern.png');
+    background-color: #2f2f2f;
+  padding-top: 1rem;
+   color: white;
+}
+
+.embla {
+  max-width: 80%;
+  margin: auto;
+  --slide-height: 19rem;
+  --slide-spacing: 3rem;
+  --slide-size: 320px;
+}
+
+.embla__viewport {
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.embla__container {
+  display: flex;
+  touch-action: pan-y pinch-zoom;
+  margin-left: calc(var(--slide-spacing) * -1);
+}
+
+.embla__slide {
+  transform: translate3d(0, 0, 0);
+  flex: 0 0 var(--slide-size);
+  min-width: 0;
+  padding-left: var(--slide-spacing);
+}
+.embla__slide__number {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  height: 100px;
+}
+
+.insurance-image {
+  width: 300px;          /* fixed width */
+  height: 100px;          /* fixed height */
+  object-fit: contain;   /* scale image without distortion */
+  display: block;
+  margin: 0 auto;
+}
+
+.accepted-insurances-title {
+  text-align: center;
+  font-size: 5rem;
+  font-family: "Italiana", serif;
+  font-weight: 600;
+  text-decoration: underline 2px solid #ffffff;
+  text-underline-offset: 5px;
+}
+.accepted-insurances-description {
+  text-align: center;
+  font-size: 1.3rem;
+  margin-bottom: 2rem;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  word-spacing: 1px;
+}
+
+
+.accepted-insurances-description li{
+  list-style-type: none;
+  margin: 0.5rem 0;
+  text-decoration: underline 1px solid #000000;
+}
+
+@media screen and (max-width: 768px) {
+  .embla {
+    max-width: 100%;
+  }
+
+  .insurance-header{
+    background-image: none;
+  }
+
+  .accepted-insurances-title {
+    font-size: 2.25rem; /* smaller title on mobile */
+  }
+  .accepted-insurances-description {
+    font-size: 1.1rem; /* smaller description on mobile */
+    padding: 0 1.5rem; /* add some padding for better readability */
+    word-spacing: 3px;
+    letter-spacing: 0.3px;
+
+  }
+  
+}

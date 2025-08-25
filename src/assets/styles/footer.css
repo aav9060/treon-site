@@ -1,0 +1,14 @@
+.footer{
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    background-color: #b5cfda;
+    padding:10px 0px;
+    text-align: center;
+}
+
+.signature {
+    font-size: 0.8rem;
+    color: #555;
+    font-style: italic;
+}

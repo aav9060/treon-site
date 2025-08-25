@@ -1,0 +1,74 @@
+.history-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3rem;
+  padding: 4rem 2rem;
+  flex-wrap: wrap;
+  background-color: #b5cfda;
+  background-image: url('src/assets/images/backgroundTextures/diagonal-striped-brick.png');
+  background-attachment: fixed;
+}
+
+.history-image {
+  width: 100%;
+  border-radius: 4px;
+}
+
+.history-content {
+  width: 100%;
+  border: 1px solid #333;
+  padding: 2rem;
+  background-color: rgba(255, 255, 255, 0.9);
+}
+
+.history-heading {
+  font-size: 2rem;
+  text-transform: uppercase;
+  color: #444;
+  margin-bottom: 0.5rem;
+  letter-spacing: 1px;
+  text-align: center;
+ 
+}
+
+.history-title {
+  font-size: 5rem;
+  font-family: 'Italiana', serif;
+  font-weight: lighter;
+  color: #000;
+  margin-bottom: 1.5rem;
+  text-decoration: underline 1px solid #000;
+  text-align: center;
+  text-underline-offset: 5px;
+    font-style: italic;
+
+}
+
+.history-description {
+  font-size: 1.3rem;
+  line-height: 1.6;
+  color: #333;
+  margin-bottom: 2rem;
+}
+
+@media screen and (max-width: 768px) {
+  .history-content{
+    padding: 1rem;
+  }
+  .history-container{
+    padding: 1rem 1rem;
+  }
+  .history-description{
+    font-size: 1em;
+  }
+  .history-title{
+    font-size:3rem;
+  }
+}
+
+@media screen and (min-width: 2000px) {
+  .history-container{
+    padding: 2% 15%;
+  }
+}
